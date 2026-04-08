@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "dungeons-perspective",
+  "version": "1.0.0",
+  "name": "Dungeons Perspective",
+  "description": "Adds a top-down dungeon crawler camera perspective. Use /topdown or press F6 to toggle.",
+  "authors": ["ali77sina"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.dungeonsperspective.DungeonsPerspectiveMod"],
+    "client": ["com.dungeonsperspective.client.DungeonsPerspectiveClient"]
+  },
+  "mixins": [
+    {
+      "config": "dungeons-perspective.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.dungeonsperspective.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "KeyboardInputMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
